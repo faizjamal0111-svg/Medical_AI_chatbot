@@ -1,0 +1,20 @@
+# Secrets — NEVER commit your API key
+.env
+
+# Python
+__pycache__/
+*.pyc
+venv/
+.venv/
+
+# Vector database (regenerated from your PDFs)
+chroma_db/
+
+# Medical PDFs — copyrighted, large; users supply their own
+books/
+
+# Editor
+.vscode/
+
+# OS
+.DS_Store

@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <link rel="stylesheet" href="popup.css" />
+</head>
+<body>
+  <div id="header">🩺 Medical AI</div>
+
+  <!-- messages get added here by popup.js -->
+  <div id="chat"></div>
+
+  <div id="inputArea">
+    <input id="message" type="text" placeholder="Ask a medical question..." />
+    <button id="send">Send</button>
+  </div>
+
+  <div id="disclaimer">⚠️ Not medical advice. Always consult a professional.</div>
+
+  <!-- load the logic LAST, after the HTML above exists -->
+  <script src="popup.js"></script>
+</body>
+</html>

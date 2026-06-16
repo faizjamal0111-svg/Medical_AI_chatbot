@@ -1,0 +1,16 @@
+# --- Phase 2+: talking to Gemini through LangChain ---
+langchain                 # the orchestration framework you just learned
+langchain-google-genai    # connects LangChain to Google's Gemini models
+python-dotenv             # loads your secret API key from a .env file
+
+# --- Phase 3+: the web backend ---
+fastapi                   # the web framework for our API
+uvicorn[standard]         # the server that actually runs FastAPI
+
+# --- Phase 5+: RAG (we'll use these later) ---
+langchain-community       # extra LangChain integrations (PDF loaders, etc.)
+langchain-chroma          # ChromaDB vector store integration
+chromadb                  # the local vector database that stores embeddings
+pypdf                     # reads text out of your medical PDF books
+langchain-huggingface     # wrapper for local HuggingFace embedding models
+sentence-transformers     # the local embedding model (all-MiniLM-L6-v2)

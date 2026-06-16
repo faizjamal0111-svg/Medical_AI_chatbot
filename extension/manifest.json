@@ -1,0 +1,11 @@
+{
+  "manifest_version": 3,
+  "name": "Medical AI Chatbot",
+  "version": "1.0",
+  "description": "Ask medical questions, answered by Gemini.",
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Medical AI"
+  },
+  "host_permissions": ["http://127.0.0.1:8000/*"]
+}
